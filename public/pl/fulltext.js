@@ -3,7 +3,7 @@ import { headingComponents } from '#src/components/Headers';
 import Introduction from './index.mdx';
 
 const pages = (await Promise.all([
-  import('./czym-jest-plec-kulturowa.mdx'),
+  import('./czym-jest-gender.mdx'),
   import('./historia.mdx'),
   import('./euforia.mdx'),
   import('./dysforia-fizyczna.mdx'),
