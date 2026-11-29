@@ -10,7 +10,7 @@ export default {
   image: '/pl/images/titlecard.png',
   pages: [
     '/pl/',
-    '/pl/czym-jest-plec',
+    '/pl/czym-jest-plec-kulturowa',
     '/pl/historia',
     '/pl/euforia',
     '/pl/dysforia-fizyczna',
