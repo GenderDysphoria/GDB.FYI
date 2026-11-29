@@ -30,7 +30,7 @@ export default {
     '/pl/hormony',
     '/pl/drugie-dojrzewanie-meskie',
     '/pl/drugie-dojrzewanie-zenskie',
-    '/pl/zalowanie',
+    '/pl/czy-warto',
     '/pl/zakonczenie',
   ],
   messages: {

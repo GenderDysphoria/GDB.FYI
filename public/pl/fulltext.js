@@ -23,7 +23,7 @@ const pages = (await Promise.all([
   import('./hormony.mdx'),
   import('./drugie-dojrzewanie-meskie.mdx'),
   import('./drugie-dojrzewanie-zenskie.mdx'),
-  import('./zalowanie.mdx'),
+  import('./czy-warto.mdx'),
   import('./zakonczenie.mdx'),
 ])).map(({ default: Page }) => <Page components={headingComponents} />);
 
