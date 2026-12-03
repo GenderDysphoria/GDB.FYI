@@ -53,12 +53,10 @@ export default {
     amab: {
       title: 'A·MAB',
       description: 'Osoba, której przy urodzeniu przypisano płeć męską na podstawie zewnętrznych narządów płciowych',
-      aliases: [ 'AMABs' ],
     },
     afab: {
       title: 'A·FAB',
       description: 'Osoba, której przy urodzeniu przypisano płeć żeńską na podstawie zewnętrznych narządów płciowych',
-      aliases: [ 'AFABs' ],
     },
     comphet: {
       title: '',
@@ -66,7 +64,6 @@ export default {
         'Przymusowa Heteroseksualność',
         'Systemowy skutek patriarchalnych i heteroseksualnych domyślnych założeń w społeczeństwie, który sprawia, że osoby homoseksualne i multiseksualne ignorują pociąg do osób tej samej płci.',
       ],
-      aliases: [ 'comp het', 'compulsory heterosexuality' ],
     },
     htz: {
       title: 'HTZ',
@@ -103,9 +100,8 @@ export default {
     DSM: {
       description: 'Diagnostic and Statistical Manual of Mental Disorders (DSM), publikacja Amerykańskiego Towarzystwa Psychiatrycznego katalogująca wszystkie rozpoznawalne zaburzenia zdrowia psychicznego.',
     },
-    karyotype: {
+    kariotyp: {
       description: 'Całościowy zestaw chromosomów w strukturze genetycznej organizmu.',
-      aliases: [ 'kareotype' ],
     },
     transkobieca: {
       description: 'Osoba, binarna lub niebinarna, której przy urodzeniu przypisano płeć męską i która ma przeważnie kobiecą tożsamość lub ekspresję płciową',
@@ -116,7 +112,6 @@ export default {
     enby: {
       title: 'Osoby niebinarne (enby)',
       description: 'Skrócona forma terminu „niebinarny", oznaczająca osoby, których płeć nie mieści się w binarnym podziale na męską i żeńską.',
-      aliases: [ 'enbies', 'enbie' ],
     },
     ssri: {
       description: 'Selektywny Inhibitor Wychwytu Zwrotnego Serotoniny (ang. Selective Serotonin Reuptake Inhibitor), rodzaj antydepresantów.',
@@ -126,12 +121,11 @@ export default {
         'Radykalna Feministka Wykluczająca Osoby Transpłciowe (ang. Trans-Exclusionary Radical Feminist)',
         'Pierwotnie termin ten odnosił się do określonej podgrupy feministek drugiej fali, które postrzegały osoby transpłciowe jako współwinne patriarchatu i usuwały je z przestrzeni feministycznych. Dziś jest pejoratywnym skrótem określającym transfobiczne kobiety, które prześladują osoby trans pod przykrywką ideałów feministycznych.',
       ],
-      aliases: [ 'terfs' ],
     },
-    phenotype: {
+    fenotyp: {
       description: 'Obserwowalne cechy organizmu, które powstają w wyniku interakcji genotypu ze środowiskiem.',
     },
-    genotype: {
+    genotyp: {
       description: 'Struktura genetyczna konkretnego organizmu lub grupy organizmów.',
     },
   },
