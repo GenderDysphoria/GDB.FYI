@@ -3,7 +3,7 @@ export default {
 
   // these two should be updated any time a translation is made current
   version: '2.1.0',
-  since: '2026-12-05',
+  since: '2026-12-10',
 
   name: 'Polski (PL)',
   menuName: 'Polski (Polish)',
