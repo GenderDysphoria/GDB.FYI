@@ -5,8 +5,8 @@ export default {
   version: '2.1.0',
   since: '2026-11-25',
 
-  name: 'English',
-  menuName: 'English',
+  name: 'English (EN)',
+  menuName: 'English', // translators, please include the english version of your language, eg: Deutsch (German)
   image: '/en/images/titlecard.png',
   pages: [
     '/en/',
