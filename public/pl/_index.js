@@ -5,8 +5,8 @@ export default {
   version: '2.1.0',
   since: '2026-12-05',
 
-  name: 'Polski',
-  menuName: 'Polski',
+  name: 'Polski (PL)',
+  menuName: 'Polski (Polish)',
   image: '/pl/images/titlecard.png',
   pages: [
     '/pl/',
