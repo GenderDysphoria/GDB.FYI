@@ -16,7 +16,7 @@ export default {
     '/pl/dysforia-fizyczna',
     '/pl/dysforia-biochemiczna',
     '/pl/dysforia-socjalna',
-    '/pl/dysforia-społeczna',
+    '/pl/dysforia-spoleczna',
     '/pl/dysforia-seksualna',
     '/pl/dysforia-prezentatywna',
     '/pl/dysforia-egzystencjonalna',

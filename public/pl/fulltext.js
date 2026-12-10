@@ -9,7 +9,7 @@ const pages = (await Promise.all([
   import('./dysforia-fizyczna.mdx'),
   import('./dysforia-biochemiczna.mdx'),
   import('./dysforia-socjalna.mdx'),
-  import('./dysforia-społeczna.mdx'),
+  import('./dysforia-spoleczna.mdx'),
   import('./dysforia-seksualna.mdx'),
   import('./dysforia-prezentatywna.mdx'),
   import('./dysforia-egzystencjonalna.mdx'),
