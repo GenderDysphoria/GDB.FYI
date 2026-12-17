@@ -34,10 +34,10 @@ export default {
     '/de/zusammenfassung',
   ],
   messages: {
-    SITE_TITLE: 'Die Gender Dysphorie Bibel',
-    SITE_DESCRIPTION: 'Eine Informationsquelle für all jene, die ihr Geschlecht in Frage stellen, schon auf Ihrer persönlichen gender-Reise sind oder einfach mehr darüber lernen möchten was es bedeutet Transgender zu sein.',
+    SITE_TITLE: 'Die Gender-Dysphorie-Bibel',
+    SITE_DESCRIPTION: 'Eine Informationsquelle für all jene, die ihr Geschlecht in Frage stellen, schon auf Ihrer persönlichen Gender-Reise sind oder einfach mehr darüber lernen möchten, was es bedeutet, transgender zu sein.',
 
-    FOOTER_PATREON: 'Diese Seite wurde dank der Unterstützung der Community ermöglicht. Wenn Ihnen diese Seite geholfen hat dann können Sie <a>via Patreon</a> oder <b>Ko-fi</b> Spenden.',
+    FOOTER_PATREON: 'Diese Seite wurde dank der Unterstützung der Community ermöglicht. Wenn Ihnen diese Seite geholfen hat, dann können Sie <a>via Patreon</a> oder <b>Ko-fi</b> spenden.',
     FOOTER_COPYRIGHT: 'Dieser Text, der Website-Code und die ursprünglichen Bilder sind <a> lizensiert unter CC BY-NC-SA.</a>',
     FOOTER_COPYRIGHT2: 'Twipped Media und anderen',
     FOOTER_PRIVACY_POLICY: 'Datenschutzrichtlinie',
@@ -54,7 +54,7 @@ export default {
       title: 'A·MAB',
       description: [
         'Assigned Male At Birth',
-        'dem männlichen Geschlecht bei der Geburt zugeordnet',
+        'Dem männlichen Geschlecht bei der Geburt zugeordnet',
       ],
       aliases: [ 'AMABs' ],
     },
@@ -66,6 +66,15 @@ export default {
       ],
       aliases: [ 'AFABs' ],
     },
+    comphet: {
+      title: '',
+      description: [
+        'Compulsory Heterosexuality',
+        'Zwangsheterosexualität',
+        'Die systemischen Auswirkungen patriarchaler und heterosexueller Normen in der Gesellschaft, die dazu führen, dass schwule und multisexuelle Menschen ihre Anziehung zu Personen des gleichen Geschlechts ignorieren.',
+      ],
+      aliases: [ 'comp het', 'compulsory heterosexuality' ],
+    },
     hrt: {
       title: 'HRT',
       description: [
@@ -73,48 +82,65 @@ export default {
         'Hormonersatztherapie',
       ],
     },
+    ffs: {
+      title: 'FFS',
+      description: [
+        'Facial Feminization Surgery',
+      ],
+    },
     GLAAD: {
       description: [
         'Gay & Lesbian Alliance Against Defamation',
-        'A US based organization that protests defamatory coverage of queer people and pushes for their acceptance.',
-        'Official website: https://www.glaad.org/',
+        'Eine in den USA ansässige Organisation, die sich gegen diffamierende Berichterstattung über queere Menschen einsetzt und sich für deren Akzeptanz engagiert.',
+        'Offizielle Website: https://www.glaad.org/',
       ],
     },
     SoC: {
       description: [
         'Standards of Care',
-        'A guidebook of standard practices for caring for a unique cohort of patients.',
+        'Ein Leitfaden mit Standardverfahren für die Versorgung einer besonderen Patientengruppe.',
       ],
     },
     WPATH: {
       title: 'W·PATH',
       description: [
         'World Professional Association for Transgender Health',
-        'A global health organization focused on understanding and treatment of gender incongruence and gender dysphoria, and creating standardized treatment for transgender and gender variant people.',
+        'Eine globale Gesundheitsorganisation, die sich auf das Verständnis und die Behandlung von Geschlechtsinkongruenz und Geschlechtsdysphorie sowie auf die Entwicklung standardisierter Behandlungsmethoden für transgender Personen und Menschen mit Geschlechtsvarianten konzentriert.',
       ],
     },
     DSM: {
-      description: 'Diagnostic and Statistical Manual of Mental Disorders, a publication by the American Psychiatric Association cataloging all diagnosable mental health conditions.',
+      description: 'Diagnostic and Statistical Manual of Mental Disorders, eine Veröffentlichung der American Psychiatric Association, in der alle diagnostizierbaren psychischen Erkrankungen aufgeführt sind.',
     },
     karyotype: {
-      description: 'The overall collection of chromosomes in an organism\'s genetic structure.',
+      description: 'Karyotyp: Die Gesamtheit der Chromosomen in der genetischen Struktur eines Organismus.',
       aliases: [ 'kareotype' ],
     },
     transfeminine: {
-      description: 'A person, binary or non-binary, who was assigned male at birth and has a predominantly feminine gender identity or presentation',
+      description: 'Transfeminin: Personen – binär oder nicht-binär – denen bei Geburt das männliche Geschlecht zugewiesen wurden und die eine überwiegend feminine Geschlechtsidentität oder -darstellung haben.',
     },
     transmasculine: {
-      description: 'A person, binary or non-binary, who was assigned female at birth and has a predominantly masculine gender identity or presentation.',
+      description: 'Transmaskulin: Personen – binär oder nicht-binär – denen bei Geburt das weibliche Geschlecht zugewiesen wurden und die eine überwiegend maskuline Geschlechtsidentität oder -darstellung haben.',
+    },
+    enby: {
+      title: 'Enbies',
+      description: 'Eine Kurzform von „non-binary“. Sie bezeichnet Menschen, deren Geschlecht nicht in das binäre Schema von männlich und weiblich passt.',
+      aliases: [ 'enbies', 'enbie' ],
     },
     ssri: {
-      description: 'Selective Serotonin Reuptake Inhibitor, a form of antidepressant.',
+      description: 'Selective Serotonin Reuptake Inhibitor, eine Form von Antidepressiva',
     },
     terf: {
       description: [
         'Trans-Exclusionary Radical Feminist',
-        'Originally this term referred to a specific subset of second-wave feminists which saw transgender people as complicit in patriarchy and would drive them from feminist spaces. Today it serves as a prejorative shorthand for transphobic women who persecute trans people under the guise of feminist ideals.',
+        'Ursprünglich bezog sich dieser Begriff auf eine bestimmte Untergruppe von Feministinnen der zweiten Welle, die transgender Personen als Komplizen des Patriarchats betrachteten und sie aus feministischen Kreisen verdrängten. Heute dient er als abwertende Kurzbezeichnung für transphobe Frauen, die transgender Personen unter dem Deckmantel feministischer Ideale verfolgen.',
       ],
       aliases: [ 'terfs' ],
+    },
+    phenotype: {
+      description: 'Phenotyp: Die beobachtbaren Merkmale oder Eigenschaften eines Organismus, die durch das Zusammenspiel von Genotyp und Umwelt entstehen.',
+    },
+    genotype: {
+      description: 'Genotyp: Die genetische Struktur eines bestimmten Organismus oder einer Gruppe von Organismen.',
     },
   },
 };

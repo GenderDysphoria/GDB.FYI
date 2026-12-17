@@ -29,8 +29,8 @@ const pages = (await Promise.all([
 
 export const meta = {
   key: 'fulltext',
-  title: 'Die Gender Dysphorie Bibel',
-  description: 'Eine ressource für diejenigen, die ihr geschlecht hinterfragen, sich bereits auf einer Gender-Reise befinden oder einfach nur mehr darüber erfahren möchten, was es bedeutet, transgender zu sein.',
+  title: 'Die Gender-Dysphorie-Bibel',
+  description: 'Eine Ressource für diejenigen, die ihr Geschlecht hinterfragen, sich bereits auf einer Gender-Reise befinden oder einfach nur mehr darüber erfahren möchten, was es bedeutet, transgender zu sein.',
   url: '/de/fulltext',
   image: '/de/images/titlecard.png',
 };
