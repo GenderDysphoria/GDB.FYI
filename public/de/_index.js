@@ -2,8 +2,8 @@ export default {
   lang: 'de',
 
   // these two should be updated any time a translation is made current
-  version: '1.0.0',
-  since: '2026-10-05',
+  version: '2.1.0',
+  since: '2026-11-25',
 
   name: 'Deutsch (DE)',
   menuName: 'Deutsch (German)',
