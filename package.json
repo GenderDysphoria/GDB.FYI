@@ -15,7 +15,8 @@
     "build-pdfs": "./gen pdfs",
     "build-prod": "NODE_ENV=production ./gen build",
     "clean": "./gen clean",
-    "deploy": "NODE_ENV=production ./gen publish",
+    "deploy": "NODE_ENV=production ./gen publish-pdf",
+    "deployq": "NODE_ENV=production ./gen publish",
     "lint": "eslint .",
     "lint-fix": "eslint --fix .",
     "hash": "git archive main | md5 > compiled/hash.txt"

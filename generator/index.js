@@ -1,6 +1,7 @@
 import log from 'fancy-log';
 
 import { BUILD_HASH } from './build-hash.js';
+import { IS_PROD } from './config.js';
 import cleanupTask from './tasks/cleanup.js';
 import copy from './tasks/copy.js';
 import cssTask from './tasks/css.js';
@@ -14,13 +15,18 @@ import watch from './watch.js';
 const tasks = {
   deploy: () => publish(),
   cloudfront: () => invalidateCloudfront(),
+  prodcheck: () => {
+    if (!IS_PROD) throw new Error("You're trying to publish without production mode.");
+  },
   publish: [
+    'prodcheck',
     'clean',
     'build',
     'deploy',
     'cloudfront',
   ],
   'publish-pdf': [
+    'prodcheck',
     'clean',
     'build',
     'pdfs',
