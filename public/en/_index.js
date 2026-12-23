@@ -109,9 +109,11 @@ export default {
     },
     transfeminine: {
       description: 'A person, binary or non-binary, who was assigned male at birth and has a predominantly feminine gender identity or presentation',
+      aliases: [ 'transfem' ],
     },
     transmasculine: {
       description: 'A person, binary or non-binary, who was assigned female at birth and has a predominantly masculine gender identity or presentation.',
+      aliases: [ 'transmasc' ],
     },
     enby: {
       title: 'Enbies',
