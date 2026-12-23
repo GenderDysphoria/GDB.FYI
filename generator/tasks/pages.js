@@ -22,11 +22,12 @@ export const WATCH_GLOB = [
   ...PAGE_GLOB,
   INDEX_GLOB,
   COMPONENT_GLOB,
+  'public/archive/**/*.{mdx,js}',
   '!public/**/_*.mdx',
   '!public/static/**',
 ];
 
-const CANONICAL_ROOT = 'https://v2.gdb.fyi/';
+const CANONICAL_ROOT = 'https://genderdysphoria.fyi/';
 
 const MINIFY_CONFIG = {
   conservativeCollapse: true,

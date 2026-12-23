@@ -2,11 +2,11 @@ export default {
   lang: 'en',
 
   // these two should be updated any time a translation is made current
-  version: '2.0.0',
-  since: '2026-10-19',
+  version: '2.1.0',
+  since: '2026-11-25',
 
-  name: 'English',
-  menuName: 'English',
+  name: 'English (EN)',
+  menuName: 'English', // translators, please include the english version of your language, eg: Deutsch (German)
   image: '/en/images/titlecard.png',
   pages: [
     '/en/',
