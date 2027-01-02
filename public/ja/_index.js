@@ -30,7 +30,7 @@ export default {
     '/ja/ホルモン', // '/ja/hormones',
     '/ja/二度目の思春期-男性化', // '/ja/second-puberty-masc',
     '/ja/二度目の思春期-女性化', // '/ja/second-puberty-fem',
-    '/ja/後悔するだろうか', // '/ja/regrets',
+    '/ja/移行してよかったと思えるの', // '/ja/regrets',
     '/ja/結論', // '/ja/conclusion',
   ],
   messages: {
