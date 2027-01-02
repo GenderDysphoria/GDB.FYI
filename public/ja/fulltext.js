@@ -23,7 +23,7 @@ const pages = (await Promise.all([
   import('./ホルモン.mdx'),
   import('./二度目の思春期-男性化.mdx'),
   import('./二度目の思春期-女性化.mdx'),
-  import('./後悔するだろうか.mdx'),
+  import('./移行してよかったと思えるの.mdx'),
   import('./結論.mdx'),
 ])).map(({ default: Page }) => <Page components={headingComponents} />);
 
